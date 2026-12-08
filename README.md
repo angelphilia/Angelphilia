@@ -21,8 +21,6 @@
 
 <div align="center">
 
-<img src="SUA-IMAGEM-PRINCIPAL" width="100%">
-
 <br><br>
 
 ﹏ ୨୧ ﹏
