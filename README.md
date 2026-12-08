@@ -1,16 +1,42 @@
-## Hi there 👋
 
-<!--
-**angelphilia/Angelphilia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="SUA-IMAGEM-DE-PERFIL" width="180" style="border-radius: 50%;">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Komanetsyn
+
+
+![Discord](https://img.shields.io/badge/%40angwlphiliac-offline-5865F2?style=flat&logo=discord&logoColor=white)
+
+
+*(' its you . . )*
+
+✦ sua bio aqui  
+✦ seus interesses  
+✦ uma frase especial
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="SUA-IMAGEM-PRINCIPAL" width="100%">
+
+<br><br>
+
+﹏ ୨୧ ﹏
+
+---
+
+seu apelido　✦　pronomes　✦　timezone
+
+---
+
+<img src="https://img.shields.io/badge/✧-2742-c9c5b5?style=flat">
+
+<br><br>
+
+﹏ ୨୧ ﹏
+
+</div>
